@@ -1,5 +1,5 @@
 {
-  "name": "mcp-chain-of-draft-prompt-tool",
+  "name": "@iflow-mcp/brendancopley_mcp_chain_of_draft_prompt_tool",
   "version": "1.1.1",
   "description": "MCP Chain of Draft (CoD) Prompt Tool - A Model Context Protocol tool for efficient reasoning",
   "type": "module",
